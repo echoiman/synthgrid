@@ -1,0 +1,33 @@
+{
+  "name": "synthgrid",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Web Audio 16-step beat & chiptune studio with procedural synthesis, live Canvas visualizer, URL sharing, and WAV export",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/echoiman/synthgrid.git"
+  },
+  "homepage": "https://echoiman.github.io/synthgrid/",
+  "bugs": {
+    "url": "https://github.com/echoiman/synthgrid/issues"
+  },
+  "keywords": [
+    "web-audio",
+    "synthesizer",
+    "sequencer",
+    "chiptune",
+    "music",
+    "javascript",
+    "canvas",
+    "zero-dependencies",
+    "html5",
+    "open-source"
+  ]
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SynthGrid — Web Audio 16-Step Beat &amp; Chiptune Studio</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo-dot"></span>
+        <h1>SynthGrid</h1>
+        <span class="pill">Zero-Dep Web Audio Studio</span>
+      </div>
+
+      <div class="transport">
+        <button id="playBtn" class="btn primary" type="button">▶ Play</button>
+        <select id="presetSelect" aria-label="Preset">
+          <option value="cyberpunk">Cyberpunk Drive</option>
+          <option value="lofi">Lo-Fi Chill</option>
+          <option value="chiptune">8-Bit Chiptune</option>
+          <option value="techno">Dark Techno</option>
+        </select>
+        <button id="randomBtn" class="btn" type="button">Randomize</button>
+        <button id="clearBtn" class="btn" type="button">Clear</button>
+        <button id="shareBtn" class="btn" type="button">Share URL</button>
+        <button id="wavBtn" class="btn accent" type="button">Export WAV</button>
+      </div>
+    </header>
+
+    <section class="visualizer-wrap">
+      <canvas id="visualizer" width="1120" height="120"></canvas>
+    </section>
+
+    <section class="controls-bar">
+      <label class="control">
+        <span>Tempo <strong id="bpmValue">124</strong> BPM</span>
+        <input id="bpmSlider" type="range" min="60" max="180" value="124" />
+      </label>
+
+      <label class="control">
+        <span>Swing <strong id="swingValue">8%</strong></span>
+        <input id="swingSlider" type="range" min="0" max="40" value="8" />
+      </label>
+
+      <label class="control">
+        <span>Filter <strong id="cutoffValue">3200 Hz</strong></span>
+        <input id="cutoffSlider" type="range" min="300" max="8000" step="50" value="3200" />
+      </label>
+
+      <label class="control">
+        <span>Waveform</span>
+        <select id="waveformSelect">
+          <option value="sawtooth">Sawtooth</option>
+          <option value="square">Square</option>
+          <option value="triangle">Triangle</option>
+          <option value="sine">Sine</option>
+        </select>
+      </label>
+
+      <label class="control">
+        <span>Scale</span>
+        <select id="scaleSelect">
+          <option value="minorPentatonic">Minor Pentatonic</option>
+          <option value="dorian">Dorian</option>
+          <option value="phrygian">Phrygian</option>
+          <option value="major">Major</option>
+        </select>
+      </label>
+    </section>
+
+    <main class="sequencer-card">
+      <div id="sequencerGrid" class="sequencer-grid"></div>
+    </main>
+
+    <footer class="footer">
+      <span>Shortcuts: <kbd>Space</kbd> Play/Stop · <kbd>R</kbd> Randomize · <kbd>C</kbd> Clear · Click &amp; drag to paint steps</span>
+      <a href="https://github.com/echoiman/synthgrid" target="_blank" rel="noopener">GitHub · MIT License</a>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
