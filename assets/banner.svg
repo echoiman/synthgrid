@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="SynthGrid hero banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060913" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#161436" />
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#e879f9" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)" />
+  <circle cx="1020" cy="80" r="140" fill="#e879f9" opacity="0.10" />
+  <circle cx="900" cy="240" r="130" fill="#2dd4bf" opacity="0.12" />
+
+  <!-- Title -->
+  <circle cx="84" cy="96" r="10" fill="#2dd4bf" />
+  <text x="108" y="108" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="46" font-weight="800" fill="#f8fafc">
+    SynthGrid
+  </text>
+  <rect x="342" y="79" width="150" height="30" rx="15" fill="#134e4a" stroke="#2dd4bf" stroke-width="1" />
+  <text x="417" y="99" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#5eead4">
+    WEB AUDIO STUDIO
+  </text>
+
+  <text x="72" y="162" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="500" fill="#cbd5e1">
+    Zero-dependency 16-step beat &amp; chiptune studio in your browser — with WAV export.
+  </text>
+
+  <!-- Stylized Sequencer Pads -->
+  <g transform="translate(72, 198)">
+    <rect x="0" y="0" width="44" height="26" rx="6" fill="#fb7185" />
+    <rect x="52" y="0" width="44" height="26" rx="6" fill="#141e35" stroke="#243252" />
+    <rect x="104" y="0" width="44" height="26" rx="6" fill="#141e35" stroke="#243252" />
+    <rect x="156" y="0" width="44" height="26" rx="6" fill="#fb7185" />
+    <rect x="208" y="0" width="44" height="26" rx="6" fill="#38bdf8" />
+    <rect x="260" y="0" width="44" height="26" rx="6" fill="#141e35" stroke="#243252" />
+    <rect x="312" y="0" width="44" height="26" rx="6" fill="#2dd4bf" />
+    <rect x="364" y="0" width="44" height="26" rx="6" fill="#e879f9" />
+
+    <rect x="0" y="34" width="44" height="26" rx="6" fill="#141e35" stroke="#243252" />
+    <rect x="52" y="34" width="44" height="26" rx="6" fill="#facc15" />
+    <rect x="104" y="34" width="44" height="26" rx="6" fill="#2dd4bf" />
+    <rect x="156" y="34" width="44" height="26" rx="6" fill="#141e35" stroke="#243252" />
+    <rect x="208" y="34" width="44" height="26" rx="6" fill="#818cf8" />
+    <rect x="260" y="34" width="44" height="26" rx="6" fill="#4ade80" />
+    <rect x="312" y="34" width="44" height="26" rx="6" fill="#141e35" stroke="#243252" />
+    <rect x="364" y="34" width="44" height="26" rx="6" fill="#38bdf8" />
+  </g>
+
+  <!-- Right-side Oscilloscope Card -->
+  <rect x="780" y="64" width="356" height="192" rx="14" fill="#080d1a" stroke="#253252" stroke-width="1.5" />
+  <path d="M 804 160 Q 834 90, 864 160 T 924 160 T 984 160 T 1044 160 T 1112 160" fill="none" stroke="url(#neon)" stroke-width="4" stroke-linecap="round" />
+  <g fill="#38bdf8" opacity="0.45">
+    <rect x="812" y="196" width="12" height="36" rx="3" />
+    <rect x="832" y="180" width="12" height="52" rx="3" />
+    <rect x="852" y="204" width="12" height="28" rx="3" />
+    <rect x="872" y="170" width="12" height="62" rx="3" />
+    <rect x="892" y="190" width="12" height="42" rx="3" />
+    <rect x="912" y="164" width="12" height="68" rx="3" />
+    <rect x="932" y="186" width="12" height="46" rx="3" />
+    <rect x="952" y="198" width="12" height="34" rx="3" />
+    <rect x="972" y="176" width="12" height="56" rx="3" />
+    <rect x="992" y="192" width="12" height="40" rx="3" />
+    <rect x="1012" y="168" width="12" height="64" rx="3" />
+    <rect x="1032" y="202" width="12" height="30" rx="3" />
+    <rect x="1052" y="184" width="12" height="48" rx="3" />
+    <rect x="1072" y="194" width="12" height="38" rx="3" />
+    <rect x="1092" y="206" width="12" height="26" rx="3" />
+  </g>
+</svg>
